@@ -449,6 +449,16 @@ class CommittedLocales(unittest.TestCase):
     def test_the_shipped_locale_files_pass_every_gate(self):
         self.assertEqual(quality.check(SCRIPTS_DIR.parent), [])
 
+    def test_glance_question_wait_and_peer_decline_take_one_name(self):
+        for locale, strings in quality.load(SCRIPTS_DIR.parent).items():
+            for key in (
+                "exchange.reconnect.ask",
+                "exchange.ble.confirm.waiting",
+                "exchange.ble.confirm.declined_by_peer",
+            ):
+                with self.subTest(locale=locale, key=key):
+                    self.assertRegex(strings[key], r"^[^{}]*\{name\}[^{}]*$")
+
 
 if __name__ == "__main__":
     unittest.main()
