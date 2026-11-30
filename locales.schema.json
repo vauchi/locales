@@ -1041,6 +1041,7 @@
     "exchange.ble.confirm.decline",
     "exchange.ble.confirm.declined_by_peer",
     "exchange.ble.confirm.declined_by_you",
+    "exchange.ble.confirm.timed_out",
     "exchange.ble.confirm.waiting",
     "exchange.ble.exchanging_default_title",
     "exchange.ble.exchanging_title",
