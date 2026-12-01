@@ -428,6 +428,7 @@
     "contact_detail.delete_contact_button",
     "contact_detail.double_tap_to_edit_hint",
     "contact_detail.double_tap_to_view_hint",
+    "contact_detail.edit_note_button",
     "contact_detail.exchange_status_label",
     "contact_detail.field_action.call",
     "contact_detail.field_action.open_in_google_maps",
