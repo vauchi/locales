@@ -1748,6 +1748,8 @@
     "notification.contact_added.body",
     "notification.emergency_alert.body",
     "notification.emergency_alert.title",
+    "notification.locked.body",
+    "notification.locked.emergency_alert.body",
     "offline.banner",
     "onboarding.a11y_not_selected",
     "onboarding.a11y_selected",
