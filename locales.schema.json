@@ -2235,6 +2235,7 @@
     "recovery.trusted_empty",
     "recovery.trusted_list_label",
     "recovery.trusted_manage_hint",
+    "recovery.trusted_unavailable",
     "recovery.verification_confidence",
     "recovery.verify_another_way_button",
     "recovery.verify_button",
