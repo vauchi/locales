@@ -2022,7 +2022,7 @@
   "privacy.no_deletion_requested": "No deletion requested",
   "privacy.remove_device": "Remove from This Device",
   "privacy.remove_device.confirm": "Remove and Erase",
-  "privacy.remove_device.detail": "Your identity stays on your other devices. This device tells them it is leaving, then erases everything Vauchi holds here. Your contacts are not told.",
+  "privacy.remove_device.detail": "Your identity stays on your other devices. This device leaves word for them, which they read the next time they sync, then erases everything Vauchi holds here.",
   "privacy.remove_device.erase_anyway": "Erase Anyway",
   "privacy.remove_device.failed": "Could not remove this device.",
   "privacy.remove_device.not_told_detail": "This device could not reach them, so nothing has been erased yet. Try again, or erase anyway and then remove this device from one of your other devices under Devices.",

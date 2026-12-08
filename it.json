@@ -2022,7 +2022,7 @@
   "privacy.no_deletion_requested": "Nessuna eliminazione richiesta",
   "privacy.remove_device": "Rimuovi da questo dispositivo",
   "privacy.remove_device.confirm": "Rimuovi e cancella",
-  "privacy.remove_device.detail": "La tua identità resta sugli altri tuoi dispositivi. Questo dispositivo li avvisa che se ne va, poi cancella tutto ciò che Vauchi conserva qui. I tuoi contatti non vengono avvisati.",
+  "privacy.remove_device.detail": "La tua identità resta sugli altri tuoi dispositivi. Questo dispositivo lascia loro un avviso che leggeranno alla prossima sincronizzazione, poi cancella tutto ciò che Vauchi conserva qui.",
   "privacy.remove_device.erase_anyway": "Cancella comunque",
   "privacy.remove_device.failed": "Impossibile rimuovere questo dispositivo.",
   "privacy.remove_device.not_told_detail": "Questo dispositivo non è riuscito a raggiungerli, quindi non è ancora stato cancellato nulla. Riprova, oppure cancella comunque e poi rimuovi questo dispositivo da uno degli altri, in Dispositivi.",
