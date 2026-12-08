@@ -957,6 +957,8 @@
     "devices.no_identity",
     "devices.open_vauchi_instruction",
     "devices.paste_placeholder",
+    "devices.pending_detail",
+    "devices.pending_stale_prompt",
     "devices.primary_description",
     "devices.qr_expired",
     "devices.revoke",
