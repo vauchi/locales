@@ -1057,6 +1057,7 @@
     "exchange.ble.confirm.declined_by_you",
     "exchange.ble.confirm.timed_out",
     "exchange.ble.confirm.waiting",
+    "exchange.ble.devices_not_set_up",
     "exchange.ble.exchanging_default_title",
     "exchange.ble.exchanging_title",
     "exchange.ble.glance_code_placeholder",

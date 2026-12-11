@@ -1056,6 +1056,7 @@
   "exchange.ble.confirm.declined_by_you": "Has rechazado el intercambio. No se ha añadido ningún contacto en este teléfono.",
   "exchange.ble.confirm.timed_out": "Este teléfono no ha recibido las dos confirmaciones a tiempo. No se ha añadido ningún contacto aquí.",
   "exchange.ble.confirm.waiting": "Esperando a que {name} confirme",
+  "exchange.ble.devices_not_set_up": "No se pudo preparar tu tarjeta porque uno de tus dispositivos no está completamente configurado. Abre Vauchi en cada uno de tus dispositivos y vuelve a intentarlo.",
   "exchange.ble.exchanging_default_title": "Intercambiando...",
   "exchange.ble.exchanging_title": "Intercambiando tarjetas",
   "exchange.ble.glance_code_placeholder": "Pega o escribe el código",

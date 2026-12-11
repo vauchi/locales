@@ -1056,6 +1056,7 @@
   "exchange.ble.confirm.declined_by_you": "Hai rifiutato lo scambio. Su questo telefono non è stato aggiunto alcun contatto.",
   "exchange.ble.confirm.timed_out": "Questo telefono non ha ricevuto entrambe le conferme in tempo. Qui non è stato aggiunto alcun contatto.",
   "exchange.ble.confirm.waiting": "In attesa della conferma di {name}",
+  "exchange.ble.devices_not_set_up": "Non è stato possibile preparare la tua scheda perché uno dei tuoi dispositivi non è configurato del tutto. Apri Vauchi su ciascuno dei tuoi dispositivi, poi riprova.",
   "exchange.ble.exchanging_default_title": "Scambio in corso...",
   "exchange.ble.exchanging_title": "Scambio delle schede",
   "exchange.ble.glance_code_placeholder": "Incolla o digita il codice",

@@ -1056,6 +1056,7 @@
   "exchange.ble.confirm.declined_by_you": "You declined the exchange. No contact was added on this phone.",
   "exchange.ble.confirm.timed_out": "This phone didn't get both confirmations in time. No contact was added here.",
   "exchange.ble.confirm.waiting": "Waiting for {name} to confirm",
+  "exchange.ble.devices_not_set_up": "Your card could not be prepared because one of your devices is not fully set up. Open Vauchi on each of your devices, then try again.",
   "exchange.ble.exchanging_default_title": "Exchanging...",
   "exchange.ble.exchanging_title": "Exchanging cards",
   "exchange.ble.glance_code_placeholder": "Paste or type the code",

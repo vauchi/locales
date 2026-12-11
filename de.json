@@ -1056,6 +1056,7 @@
   "exchange.ble.confirm.declined_by_you": "Du hast den Austausch abgelehnt. Auf diesem Telefon wurde kein Kontakt hinzugefügt.",
   "exchange.ble.confirm.timed_out": "Dieses Telefon hat nicht rechtzeitig beide Bestätigungen erhalten. Hier wurde kein Kontakt hinzugefügt.",
   "exchange.ble.confirm.waiting": "Warten auf die Bestätigung von {name}",
+  "exchange.ble.devices_not_set_up": "Deine Karte konnte nicht vorbereitet werden, weil eines deiner Geräte nicht vollständig eingerichtet ist. Öffne Vauchi auf jedem deiner Geräte und versuche es dann erneut.",
   "exchange.ble.exchanging_default_title": "Austausch läuft...",
   "exchange.ble.exchanging_title": "Karten werden ausgetauscht",
   "exchange.ble.glance_code_placeholder": "Code einfügen oder eintippen",
