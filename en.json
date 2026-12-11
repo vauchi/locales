@@ -1822,6 +1822,7 @@
   "onboarding.name_placeholder": "Enter your name",
   "onboarding.name_subtitle": "How you appear to contacts",
   "onboarding.name_title": "What's your name?",
+  "onboarding.next_seed_presence_prompt": "Confirm it's you. Vauchi then locks a spare key on this phone, so your contacts can still recognise you if you ever have to replace your identity.",
   "onboarding.phone_a11y": "Phone number input",
   "onboarding.phone_a11y_hint": "Enter your phone number",
   "onboarding.phone_placeholder": "Phone number",

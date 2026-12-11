@@ -1822,6 +1822,7 @@
   "onboarding.name_placeholder": "Introduce su nombre",
   "onboarding.name_subtitle": "Cómo aparece ante sus contactos",
   "onboarding.name_title": "¿Cómo se llama?",
+  "onboarding.next_seed_presence_prompt": "Confirma que eres tú. Vauchi guardará entonces una clave de reserva bloqueada en este teléfono, para que tus contactos puedan seguir reconociéndote si alguna vez tienes que reemplazar tu identidad.",
   "onboarding.phone_a11y": "Campo del número de teléfono",
   "onboarding.phone_a11y_hint": "Introduce su número de teléfono",
   "onboarding.phone_placeholder": "Numero de teléfono",

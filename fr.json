@@ -1822,6 +1822,7 @@
   "onboarding.name_placeholder": "Saisissez votre nom",
   "onboarding.name_subtitle": "Comment vous apparaissez à vos contacts",
   "onboarding.name_title": "Quel est votre nom ?",
+  "onboarding.next_seed_presence_prompt": "Confirmez que c'est bien vous. Vauchi conserve alors une clé de secours verrouillée sur ce téléphone, afin que vos contacts puissent toujours vous reconnaître si vous devez un jour remplacer votre identité.",
   "onboarding.phone_a11y": "Champ du numéro de téléphone",
   "onboarding.phone_a11y_hint": "Saisissez votre numéro de téléphone",
   "onboarding.phone_placeholder": "Numéro de téléphone",
