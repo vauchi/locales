@@ -476,6 +476,8 @@
     "contact_detail.recovery_trusted_label",
     "contact_detail.remove_location_a11y_label",
     "contact_detail.remove_location_label",
+    "contact_detail.save_to_address_book",
+    "contact_detail.save_to_address_book_hint",
     "contact_detail.select_items_hint",
     "contact_detail.shared_with_title",
     "contact_detail.tag_name_too_long",
