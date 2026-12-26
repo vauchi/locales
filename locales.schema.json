@@ -1175,6 +1175,7 @@
     "exchange.qr_detected",
     "exchange.qr_error",
     "exchange.reconnect.ask",
+    "exchange.reconnect.glance_needs_hover",
     "exchange.reconnect.kept_by_them",
     "exchange.reconnect.kept_by_you",
     "exchange.reconnect.link_needs_meeting",
